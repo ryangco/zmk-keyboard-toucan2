@@ -41,8 +41,8 @@
             >;
         };
 
-        BUTTON {
-            display-name = "Button";
+        BTN {
+            display-name = "Btn";
             bindings = <
 &kp LG(Z)  &kp LG(X)  &kp LG(C)  &kp LG(V)  &kp LS(LG(Z))    &kp LS(LG(Z))  &kp LG(V)  &kp LG(C)  &kp LG(X)  &kp LG(Z)
 &kp LGUI   &kp LALT   &kp LCTRL  &kp LSHFT  &none            &none          &kp LSHFT  &kp LCTRL  &kp LALT   &kp LGUI
@@ -307,7 +307,7 @@
 
 / {
     behaviors {
-        u_to_U_BUTTON: u_to_U_BUTTON {
+        u_to_U_BTN: u_to_U_BTN {
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
             tapping-term-ms = <200>;
@@ -406,7 +406,7 @@
             timeout-ms = <200>;
         };
 
-        thumbcombos_U_BUTTON_LEFT {
+        thumbcombos_U_BTN_LEFT {
             layers = <3>;
             key-positions = <31 32>;
             bindings = <&mkp MB3>;
@@ -448,7 +448,7 @@
             timeout-ms = <200>;
         };
 
-        thumbcombos_U_BUTTON_RIGHT {
+        thumbcombos_U_BTN_RIGHT {
             layers = <3>;
             key-positions = <33 34>;
             bindings = <&mkp MB3>;
